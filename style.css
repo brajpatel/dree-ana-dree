@@ -28,51 +28,14 @@ h1 {
     gap: 2rem;
 }
 
-.first {
-    background: url('./assets/thumbnail-1.png') no-repeat center;
-}
-
-.first:hover {
-    border: 1px solid rgb(123, 199, 222);
-}
-
-.second {
-    background: url('./assets/thumbnail-2.png') no-repeat;
-    background-position: 20%;
-}
-
-.second:hover {
-    border: 1px solid rgb(211, 211, 211);
-}
-
-.third {
-    background: url('./assets/thumbnail-3.jpg') no-repeat;
-    background-position: 20%;
-}
-
-.third:hover {
-    border: 1px solid rgb(104, 236, 43);
-}
-
-.fourth {
-    background: url('./assets/thumbnail-4.jpg') no-repeat;
-    background-position: 70%;
-}
-
-.fourth:hover {
-    border: 1px solid rgb(211, 211, 211);
-}
-
 .card {
     height: 418px;
     width: 304px;
-    background-size: cover;
     border: 1px solid #010101;
     position: relative;
     cursor: pointer;
     transition: 0.3s ease;
 }
-
 
 .card::after {
     content: "";
@@ -83,8 +46,61 @@ h1 {
     width: 100%;
 }
 
+.first {
+    background: url('./assets/thumbnail-1.png') no-repeat center;
+    background-size: 600%;
+}
+
+.first:hover {
+    border: 1px solid rgb(123, 199, 222);
+}
+
+.second {
+    background: url('./assets/thumbnail-2.png') no-repeat;
+    background-size: 600%;
+    background-position: 16.5% 9%;
+}
+
+.second:hover {
+    border: 1px solid rgb(211, 211, 211);
+}
+
+.third {
+    background: url('./assets/thumbnail-3.jpg') no-repeat;
+    background-size: 180%;
+    background-position: 35% 55%;
+}
+
+.third:hover {
+    border: 1px solid rgb(104, 236, 43);
+}
+
+
+.fourth {
+    background: url('./assets/thumbnail-4.png') no-repeat;
+    background-size: 200%;
+    background-position: 50% 40%;
+}
+
+.fourth:hover {
+    border: 1px solid rgb(234, 214, 101);
+}
+
+
+.fifth {
+    background: url('./assets/thumbnail-5.png') no-repeat;
+    background-size: 180%;
+    background-position: 50%;
+}
+
+.fifth:hover {
+    border: 1px solid rgb(183, 101, 216);
+}
+
+
+
 .first::after {
-    background: linear-gradient(0deg, rgb(8, 39, 49) 5%,rgba(8, 39, 49, 0.4) 30%,rgba(8, 39, 49, 0) 70%),linear-gradient(35deg,rgb(8, 39, 49) 10%,rgba(8, 39, 49, 0) 40%);
+    background: linear-gradient(0deg, rgb(4, 36, 47) 5%,rgba(4, 36, 47, 0.4) 30%,rgba(4, 36, 47, 0) 70%),linear-gradient(35deg,rgb(4, 36, 47) 10%,rgba(4, 36, 47, 0) 40%);
 }
 
 .second::after {
@@ -96,7 +112,11 @@ h1 {
 }
 
 .fourth::after {
-    background: linear-gradient(0deg, rgb(41, 41, 41) 5%,rgba(41, 41, 41, 0.4) 30%,rgba(41, 41, 41, 0) 70%),linear-gradient(35deg,rgb(41, 41, 41) 10%,rgba(41, 41, 41, 0) 40%);
+    background: linear-gradient(0deg, rgb(234, 214, 101) 5%,rgba(234, 214, 101, 0.4) 30%,rgba(234, 214, 101, 0) 70%),linear-gradient(35deg,rgb(234, 214, 101) 10%,rgba(234, 214, 101, 0) 40%);
+}
+
+.fifth::after {
+    background: linear-gradient(0deg, rgb(98, 48, 118) 5%,rgba(98, 48, 118, 0.4) 30%,rgba(98, 48, 118, 0) 70%),linear-gradient(35deg,rgb(98, 48, 118) 10%,rgba(98, 48, 118, 0) 40%);
 }
 
 h3 {
