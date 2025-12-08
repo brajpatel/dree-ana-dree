@@ -52,7 +52,7 @@ function adjustBall() {
         ball.addEventListener('click', pageTransition);
     }
     else {
-        let words = ['Chlay', 'Sa', 'Ana', 'Bruh', 'Dree', 'Bum'];
+        let words = ['Chlay', 'Sa', 'Ana', 'Bruh', 'Dree', 'Puff', 'Cheeucheeu'];
         let wordsNum = Math.floor(Math.random() * words.length);
 
         ball.textContent = words[wordsNum];
