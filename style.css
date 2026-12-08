@@ -52,7 +52,7 @@ h1 {
 }
 
 .first:hover {
-    border: 1px solid rgb(123, 199, 222);
+    border: 1px solid rgb(63, 148, 174);
 }
 
 .second {
@@ -78,26 +78,33 @@ h1 {
 
 .fourth {
     background: url('./assets/thumbnail-4.png') no-repeat;
-    background-size: 200%;
+    background-size: 140%;
     background-position: 50% 40%;
 }
 
 .fourth:hover {
-    border: 1px solid rgb(234, 214, 101);
+    border: 1px solid rgb(79, 187, 208);
 }
 
-
 .fifth {
-    background: url('./assets/thumbnail-5.png') no-repeat;
-    background-size: 180%;
-    background-position: 50%;
+    background: url('./assets/thumbnail-5.jpg') no-repeat;
+    background-size: 100%;  
+    background-position: 50% 40%;
 }
 
 .fifth:hover {
-    border: 1px solid rgb(183, 101, 216);
+    border: 1px solid rgb(202, 5, 5);
 }
 
+.sixth {
+    background: url('./assets/thumbnail-6.gif') no-repeat;
+    background-size: 175%;  
+    background-position: 20% 40%;
+}
 
+.sixth:hover {
+    border: 1px solid rgb(151, 96, 203);
+}
 
 .first::after {
     background: linear-gradient(0deg, rgb(4, 36, 47) 5%,rgba(4, 36, 47, 0.4) 30%,rgba(4, 36, 47, 0) 70%),linear-gradient(35deg,rgb(4, 36, 47) 10%,rgba(4, 36, 47, 0) 40%);
@@ -112,11 +119,15 @@ h1 {
 }
 
 .fourth::after {
-    background: linear-gradient(0deg, rgb(234, 214, 101) 5%,rgba(234, 214, 101, 0.4) 30%,rgba(234, 214, 101, 0) 70%),linear-gradient(35deg,rgb(234, 214, 101) 10%,rgba(234, 214, 101, 0) 40%);
+    background: linear-gradient(0deg, rgb(79, 187, 208) 5%,rgba(79, 187, 208, 0.4) 30%,rgba(79, 187, 208, 0) 70%),linear-gradient(35deg,rgb(79, 187, 208) 10%,rgba(79, 187, 208, 0) 40%);
 }
 
 .fifth::after {
-    background: linear-gradient(0deg, rgb(98, 48, 118) 5%,rgba(98, 48, 118, 0.4) 30%,rgba(98, 48, 118, 0) 70%),linear-gradient(35deg,rgb(98, 48, 118) 10%,rgba(98, 48, 118, 0) 40%);
+    background: linear-gradient(0deg, rgb(202, 5, 5) 5%,rgba(202, 5, 5, 0.4) 30%,rgba(202, 5, 5, 0) 70%),linear-gradient(35deg,rgb(202, 5, 5) 10%,rgba(202, 5, 5, 0) 40%);
+}
+
+.sixth::after {
+    background: linear-gradient(0deg, rgb(151, 96, 203) 5%,rgba(151, 96, 203, 0.4) 30%,rgba(151, 96, 203, 0) 70%),linear-gradient(35deg,rgb(151, 96, 203) 10%,rgba(151, 96, 203, 0) 40%);
 }
 
 h3 {
