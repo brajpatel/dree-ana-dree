@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Barlow', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--body);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 2rem;
+    transition: all 2s ease;
+}
+
+h1 {
+    text-decoration: underline;
+    text-align: center;
+    animation: slowEnter 6s ease forwards;
+}
+
+.container {
+    width: 90vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-bottom: 1rem;
+}
+
+.image-left,
+.image-right {
+    height: 20vh;
+    min-width: 150px;
+    background: url('./assets/images/aha.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+}
+
+.image-left.show,
+.image-right.show {
+    animation: imageEnter 10s ease forwards;
+}
+
+@keyframes imageEnter {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.wheel-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: slowEnter 6s ease forwards;
+}
+
+@keyframes slowEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.arrow {
+    user-select: none;
+    font-size: 2rem;
+    transform: translateX(20px);
+    z-index: 1;
+}
+
+.wheel {
+    background: url('./assets/images/wheel.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 60vh;
+    min-width: 60vh;
+    /* overflow: hidden; */
+    transition: all 0.3s ease;
+}
+
+.wheel.spin-one {
+    animation: spin 7.5s forwards;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0);
+    }
+    99% {
+        transform: rotate(270deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.wheel.spin-two {
+    animation: spinTwo 0.5s forwards;
+}
+
+@keyframes spinTwo {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.wheel.spin-three {
+    animation: spinThree 0.5s forwards;
+}
+
+@keyframes spinThree {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.wheel.spin-four {
+    animation: spinFour 1s forwards;
+}
+
+@keyframes spinFour {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(720deg);
+    }
+}
+
+.wheel.spin-five {
+    animation: spinFive 0.5s forwards;
+}
+
+@keyframes spinFive {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.wheel.spin-fr {
+    animation: spinFr 0.25s infinite;
+}
+
+@keyframes spinFr {
+    from {
+        transform: rotate(0);
+    }
+    
+    to {
+        transform: rotate(720deg);
+    }
+}
+
+.spin-button {
+    height: 20%;
+    width: 20%;
+    background: red;
+    border: 4px solid darkred;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+
+.video-container {
+    height: 100vh;
+    padding: 2rem 1rem;
+    display: none;
+    gap: 1rem;
+    opacity: 0;
+    animation: videoEnter 4s 2s ease forwards;
+}
+
+@keyframes videoEnter {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+video {
+    height: auto;
+    width: 80%;
+    display: block;
+}
+
+.return-button {
+    background: var(--card-dark);
+    padding: 0.5rem 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.return-button:hover {
+    background: #313131;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 100%;
+  }
+
+  .arrow  {
+    font-size: 1.2rem;
+  }
+    
+  .wheel {
+    max-height: 75vw;
+    min-width: 75vw;
+  }
+
+  .video-container {
+    padding: 0;
+  }
+
+  video {
+    width: 90%;
+  }
+
+  .return-button {
+    font-size: 0.75rem;
+  }
+}
+
+:root {
+    --body-light: #f9f9f9;
+    --body-dark: #121212;
+
+    --text-light: #121212;
+    --text-dark: #eaebea;
+
+    --card-light: #ffffff;
+    --card-dark: #212121;
+    --card-border-light: #b5b5b5;
+    --card-border-dark: #1c1c1c;
+    --card-shadow-light: #939393;
+    --card-shadow-dark: #000000;
+}
+
+.light {
+    --body: var(--body-light);
+    --text-color: var(--text-light);
+    --card-background: var(--card-light);
+    --card-border: var(--card-border-light);
+    --card-shadow: var(--card-shadow-light);
+}
+
+.dark {
+    --body: var(--body-dark);
+    --text-color: var(--text-dark);
+    --card-background: var(--card-dark);
+    --card-border: var(--card-border-dark);
+    --card-shadow: var(--card-shadow-dark);
+    padding: 0.5rem;
+}
